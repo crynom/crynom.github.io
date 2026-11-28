@@ -4,7 +4,7 @@ title: Contact
 permalink: /contact/
 ---
 
-Questions, corrections, disagreements, or just saying hi? Drop a note below. Your message is forwarded to me privately; leave an email if you'd like a reply.
+Want to reach me for some reason? Please drop a message below! Don't forget to leave a reply address if you want me to respond.
 
 {% if site.contact_form_endpoint != "" and site.contact_form_endpoint %}
 <form class="contact" action="{{ site.contact_form_endpoint }}" method="POST">
