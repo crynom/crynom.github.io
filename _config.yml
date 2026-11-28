@@ -15,6 +15,20 @@ plugins:
   - jekyll-remote-theme
   - jekyll-feed
   - jekyll-seo-tag
+  - jektex
+
+# Math rendered at build time by jektex. Inline: $$x^2$$ mid-sentence or \( x^2 \).
+# Display: $$ ... $$ as its own paragraph, or \[ ... \]. A single $ is NOT math.
+jektex:
+  cache_dir: ".jektex-cache"
+  ignore: ["*.xml"]   # skip feed.xml
+
+# Defaults GitHub's old built-in build applied that plain Jekyll 4 does not.
+sass:
+  style: compressed
+kramdown:
+  syntax_highlighter_opts:
+    default_lang: plaintext
 
 theme_config:
   # Keep "light": the dark palette is set directly in assets/css/main.scss.

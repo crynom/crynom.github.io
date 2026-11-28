@@ -4,3 +4,7 @@ _site/
 *.swp
 *.swo
 *~
+.jektex-cache/
+vendor/
+.bundle/
+.claude/launch.json

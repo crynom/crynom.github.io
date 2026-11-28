@@ -2,7 +2,8 @@
 # Replaces the theme's main.scss: loads the theme's styles, then the overrides below.
 ---
 
-@import "no-style-please";
+@use "sass:color";
+@use "no-style-please";
 
 // ---------- Yap City palette (dark, terminal green) ---------- //
 $bg:      #0b0e0b;
@@ -18,10 +19,10 @@ body { color: $fg; }
 h1, h2, h3, h4 { color: $heading; }
 
 a { color: $accent; text-decoration: none; }
-a:visited { color: darken($accent, 18%); }
+a:visited { color: color.adjust($accent, $lightness: -18%); }
 a:hover { text-decoration: underline; }
 
-*:target { background-color: darken($accent, 38%); }
+*:target { background-color: color.adjust($accent, $lightness: -38%); }
 
 code { color: $fg; background-color: $surface; }
 table, th, td, blockquote { border-color: $dim; }
