@@ -4,6 +4,11 @@ description: Analyses and opinion pieces on things I find interesting.
 author: Michael
 url: "https://crynom.github.io"
 
+# Contact form (contact.md). The form posts here; swap the URL to change provider.
+# Formspree: create a form at formspree.io and paste its endpoint, e.g. "https://formspree.io/f/abcdwxyz".
+# Leave empty to show a "coming soon" note instead of the form.
+contact_form_endpoint: "https://formspree.io/f/xkjrabrd"
+
 # Theme pulled from GitHub at build time, pinned to a release so upstream changes never alter the site unannounced.
 remote_theme: riggraz/no-style-please@v0.3.1
 plugins:

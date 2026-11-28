@@ -20,3 +20,7 @@ Now, I'm just going to write as a means to preserve my voice. Hi :) to anyone or
 ## Projects
 
 - [Missager]({{ '/missager/' | relative_url }}): a daily paper triage feed, one card per new paper, for deciding quickly what deserves a full read.
+
+## Get in touch
+
+Have a thought on something I wrote? Use the [contact form]({{ '/contact/' | relative_url }}).

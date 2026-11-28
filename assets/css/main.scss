@@ -27,7 +27,37 @@ code { color: $fg; background-color: $surface; }
 table, th, td, blockquote { border-color: $dim; }
 hr { color: $dim; }
 
-.meta { color: $dim; font-size: 1rem; margin-top: -0.5rem; }
+// `.post .meta` (not just `.meta`) so it outranks the `.post p` body-font rule below.
+.post .meta { color: $dim; font-family: monospace; font-size: 1rem; margin-top: -0.5rem; }
+
+// ---------- Contact form ---------- //
+.contact label { display: block; margin: 1.2rem 0 0.3rem; font-family: monospace; }
+.contact .opt { color: $dim; font-size: 0.9rem; }
+.contact input,
+.contact textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.6rem;
+  background: $surface;
+  color: $fg;
+  border: thin solid $dim;
+  font: inherit;
+  font-size: 1rem;
+}
+.contact input:focus,
+.contact textarea:focus { outline: none; border-color: $accent; }
+.contact button {
+  margin-top: 1.5rem;
+  padding: 0.5rem 1.5rem;
+  background: transparent;
+  color: $accent;
+  border: thin solid $accent;
+  font-family: monospace;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.contact button:hover { background: $accent; color: $bg; }
+.contact .hp { position: absolute; left: -9999px; }
 
 // ---------- Long-form reading ---------- //
 // Menus, titles and dates stay monospace; paragraphs inside posts use a proportional

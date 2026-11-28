@@ -13,6 +13,8 @@ entries:
         url: /archive/
       - title: about
         url: /about/
+      - title: contact
+        url: /contact/
       - title: rss
         url: /feed.xml
 
