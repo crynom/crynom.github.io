@@ -19,7 +19,8 @@ Now, I'm just going to write as a means to preserve my voice. Hi :) to anyone or
 
 ## Projects
 
-- [Missager]({{ '/missager/' | relative_url }}): a daily paper triage feed for quickly deciding what deserves a full read.
+- [Missager](https://missager.crynom.workers.dev/): a daily paper triage feed for quickly deciding what deserves a full read.
+- [Risky Bidness](https://market-making-game.crynom.workers.dev/): a card game around expected values and making a market.
 
 ## Get in touch
 

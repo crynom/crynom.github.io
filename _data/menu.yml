@@ -22,4 +22,6 @@ entries:
     url: false
     entries:
       - title: missager
-        url: /missager/
+        url: https://missager.crynom.workers.dev/
+      - title: Risky Bidness
+        url: https://market-making-game.crynom.workers.dev/
