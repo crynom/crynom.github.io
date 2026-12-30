@@ -8,3 +8,6 @@ _site/
 vendor/
 .bundle/
 .claude/launch.json
+
+# Originals and keys of enciphered posts. This repo is public: never commit these.
+_private/
