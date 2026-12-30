@@ -60,6 +60,26 @@ hr { color: $dim; }
 .contact button:hover { background: $accent; color: $bg; }
 .contact .hp { position: absolute; left: -9999px; }
 
+// ---------- Key box on enciphered posts ---------- //
+.title-row { display: flex; align-items: center; column-gap: 1.5rem; }
+.title-row h1 { flex: 1; }
+#cipher-key {
+  flex: none;
+  width: 9rem;
+  box-sizing: border-box;
+  padding: 0.4rem 0.6rem;
+  background: $surface;
+  color: $accent;
+  border: thin solid $dim;
+  font-family: monospace;
+  font-size: 1rem;
+}
+#cipher-key:focus { outline: none; border-color: $accent; }
+@media (max-width: 600px) { // phones: box drops below the title
+  .title-row { display: block; }
+  #cipher-key { margin-bottom: 1.5rem; }
+}
+
 // ---------- Long-form reading ---------- //
 // Menus, titles and dates stay monospace; paragraphs inside posts use a proportional
 // font, which is easier on the eyes for long essays.
