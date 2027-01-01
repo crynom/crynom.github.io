@@ -53,7 +53,7 @@ export function encipherPost(source) {
   if (/\{\{|\{%/.test(body.replace(KEEP, ""))) throw new Error("Enciphered posts can only use Liquid inside link targets.");
 
   const secret = transform(body, key, ENCIPHER);
-  if (secret === body) throw new Error("The text came out unchanged, so nothing was written. Is makeCipher done, and the key not just A's?");
+  if (secret === body) throw new Error("The text came out unchanged, so nothing was written. Does the article have any letters?");
   if (transform(secret, key, DECIPHER) !== body) throw new Error("Deciphering did not give the original back, so nothing was written.");
 
   return `---\n${front.replace(/^key:.*\n/m, "")}cipher: vigenere\n---\n${secret}`;
